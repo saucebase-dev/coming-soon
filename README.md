@@ -9,7 +9,7 @@
 
 </div>
 
-A configurable coming soon page and site access gate for Saucebase.
+A Laravel coming soon page and site access gate for Saucebase, on Vue or React.
 
 A module for [Saucebase](https://github.com/saucebase-dev/saucebase), the AI-ready Laravel SaaS kit. Modules are Composer packages you add to a Saucebase app; once installed, the code is yours to change.
 
