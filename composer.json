@@ -21,7 +21,7 @@
   "homepage": "https://packagist.org/packages/saucebase/coming-soon",
   "type": "saucebase-module",
   "license": "MIT",
-  "version": "v1.1.0",
+  "version": "v1.1.1",
   "authors": [
     {
       "name": "Saucebase",
