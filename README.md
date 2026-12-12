@@ -46,7 +46,7 @@ npm install && npm run build
 
 Coming Soon is off by default. Enable it and edit the page text in the admin panel, under **Settings → Coming Soon**.
 
-Set `path` and `except_routes` in the application's `config/coming-soon.php`. The default path is `/coming-soon`; choose a path separate from the homepage. Route exceptions accept names and wildcard patterns. The default `except_routes` is empty, so the sign-in page is redirected too: add your app's sign-in routes before you turn Coming Soon on, or a signed-out administrator cannot sign in again. The [docs](https://docs.saucebase.dev/modules/coming-soon/#keeping-pages-open) list the routes to add. The admin panel is not redirected, because it does not use the `web` middleware group.
+Set `path` and `except_routes` in the application's `config/coming-soon.php`. The default path is `/coming-soon`; choose a path separate from the homepage. Route exceptions accept names and wildcard patterns. The install writes that file with the sign-in pages your app has among Laravel's `login`, `password.request` and `password.reset`, so a signed-out administrator can sign in again. An existing file is left as it is. Installed Coming Soon before your sign-in pages? Run `php artisan coming-soon:install` once they exist. Other ways to sign in, such as magic links or social login, need their routes added by hand: the [docs](https://docs.saucebase.dev/modules/coming-soon/#keeping-pages-open) list them. The admin panel is not redirected, because it does not use the `web` middleware group.
 
 ### Links in emails
 

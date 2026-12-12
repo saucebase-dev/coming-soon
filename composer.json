@@ -38,6 +38,9 @@
       "frameworks": [
         "vue",
         "react"
+      ],
+      "post-install": [
+        "php artisan coming-soon:install"
       ]
     },
     "branch-alias": {
