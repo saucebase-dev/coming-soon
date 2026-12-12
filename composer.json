@@ -18,7 +18,7 @@
     "pre-launch",
     "site-access"
   ],
-  "homepage": "https://packagist.org/packages/saucebase/coming-soon",
+  "homepage": "https://docs.saucebase.dev/modules/coming-soon/",
   "type": "saucebase-module",
   "license": "MIT",
   "version": "v1.1.1",
