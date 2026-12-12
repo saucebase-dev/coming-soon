@@ -9,6 +9,9 @@
 
 </div>
 
+> [!TIP]
+> **Full documentation:** [docs.saucebase.dev/modules/coming-soon](https://docs.saucebase.dev/modules/coming-soon/)
+
 A Laravel coming soon page and site access gate for Saucebase, on Vue or React.
 
 A module for [Saucebase](https://github.com/saucebase-dev/saucebase), the AI-ready Laravel SaaS kit. Modules are Composer packages you add to a Saucebase app; once installed, the code is yours to change.
@@ -43,7 +46,7 @@ npm install && npm run build
 
 Coming Soon is off by default. Enable it and edit the page text in the admin panel, under **Settings → Coming Soon**.
 
-Set `path` and `except_routes` in the application's `config/coming-soon.php`. The default path is `/coming-soon`; choose a path separate from the homepage. Route exceptions accept names and wildcard patterns. Allow the application's login and admin routes so administrators can still sign in and manage settings.
+Set `path` and `except_routes` in the application's `config/coming-soon.php`. The default path is `/coming-soon`; choose a path separate from the homepage. Route exceptions accept names and wildcard patterns. The install writes that file with the sign-in pages your app has among Laravel's `login`, `password.request` and `password.reset`, so a signed-out administrator can sign in again. An existing file is left as it is. Installed Coming Soon before your sign-in pages? Run `php artisan coming-soon:install` once they exist. Other ways to sign in, such as magic links or social login, need their routes added by hand: the [docs](https://docs.saucebase.dev/modules/coming-soon/#keeping-pages-open) list them. The admin panel is not redirected, because it does not use the `web` middleware group.
 
 ### Links in emails
 
