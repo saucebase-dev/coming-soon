@@ -48,6 +48,10 @@ class InstallComingSoonCommand extends Command
 
         $this->components->info('config/coming-soon.php keeps these pages open: '.implode(', ', $routes).'.');
 
+        if ($this->laravel->configurationIsCached()) {
+            $this->components->warn('Your config is cached, so this applies only after: php artisan config:cache');
+        }
+
         return self::SUCCESS;
     }
 }

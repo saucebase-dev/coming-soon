@@ -55,6 +55,17 @@ class ComingSoonInstallTest extends TestCase
         $this->assertContains('login', $expected);
     }
 
+    /** A cached config keeps the old, empty except_routes until it is rebuilt. */
+    public function test_with_a_cached_config_it_says_to_rebuild_it(): void
+    {
+        // What the framework records at boot when the config came from bootstrap/cache.
+        $this->app->instance('config_loaded_from_cache', true);
+
+        $this->artisan('coming-soon:install')
+            ->expectsOutputToContain('php artisan config:cache')
+            ->assertSuccessful();
+    }
+
     public function test_an_existing_config_is_left_as_it_is(): void
     {
         File::put(config_path('coming-soon.php'), "<?php\n\nreturn ['except_routes' => ['mine']];\n");
